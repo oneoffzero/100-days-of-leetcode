@@ -8,19 +8,17 @@ How much better can I get at solving problems in 100 days? I’ll try one new pr
 
 ## The rules
 
-I get 30 minutes to work independently before asking AI for a hint. I write the code myself either way. An accepted submission after a hint counts as assisted. If I don’t finish, I record the attempt as unsolved.
+My first optional hint unlocks after 30 minutes on Medium and 45 on Hard. Day 100 is the Hard finale. I write the code myself either way. An accepted submission after a hint counts as assisted. If I don’t finish, I record the attempt as unsolved.
 
 | Days | Difficulty |
 | --- | --- |
-| 001–033 | Easy |
-| 034–066 | Medium |
-| 067–099 | Hard |
-| 100 | Finale |
+| 001-060 | Medium |
+| 061-100 | Hard |
 
 ## Progress
 
-0 of 100 attempted · 0 independent · 0 assisted · 0 unsolved
+1 of 100 attempted · 0 independent · 0 assisted · 1 unsolved
 
 | Day | Problem | Result | Minutes | Code and notes | Video |
 | --- | --- | --- | --- | --- | --- |
-| — | First attempt on January 1 | — | — | — | — |
+| 001 | [house-robber](https://leetcode.com/problems/house-robber/) | Unsolved | 66 | [Review](LeetCode/Medium/house-robber/) | — |
