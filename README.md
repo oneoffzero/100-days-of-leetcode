@@ -17,8 +17,9 @@ My first optional hint unlocks after 30 minutes on Medium and 45 on Hard. Day 10
 
 ## Progress
 
-1 of 100 attempted · 0 independent · 0 assisted · 1 unsolved
+2 of 100 attempted · 1 independent · 0 assisted · 1 unsolved
 
 | Day | Problem | Result | Minutes | Code and notes | Video |
 | --- | --- | --- | --- | --- | --- |
 | 001 | [house-robber](https://leetcode.com/problems/house-robber/) | Unsolved | 66 | [Review](LeetCode/Medium/house-robber/) | — |
+| 002 | [find-peak-element](https://leetcode.com/problems/find-peak-element/) | Independent | 12 | [Review](LeetCode/Medium/find-peak-element/) | — |
