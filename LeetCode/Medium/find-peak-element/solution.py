@@ -5,21 +5,15 @@ class Solution(object):
         :rtype: int
         """
 
-        if len(nums)==1:
-            return 0
+        left = 0
+        right = len(nums) - 1
 
-        for i in range(len(nums)):
-            if i == 0:
-                if (nums[i] > nums[i+1]):
-                    return i
-                continue
-            if i == len(nums)-1:
-                if (nums[i] > nums[i-1]):
-                    return i
-                continue
-            if (nums[i]>nums[i-1] and nums[i]>nums[i+1]):
-                return i
-        return -1
+        while left < right:
+            i = (left + right) // 2
 
+            if nums[i] < nums[i + 1]:
+                left = i + 1
+            else:
+                right = i
 
-        
+        return left
